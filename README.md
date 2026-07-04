@@ -25,8 +25,10 @@ Sou movido por aprendizado contínuo e resolução de problemas — se ainda nã
 
 ### 🛠️ Tecnologias
 
-**Back-end:** Python, Java, Node.js
-**Front-end:** JavaScript, HTML, CSS
+**Back-end:** Node.js, Django, Spring-Boot
+
+**Front-end:** Next.js, Vue, Nuxt, React Native
+
 **Outros:** Docker, APIs REST, automações
 
 ---
