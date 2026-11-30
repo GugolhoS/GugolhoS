@@ -35,13 +35,15 @@ Sou movido por aprendizado contínuo e resolução de problemas — se ainda nã
 
 ### 📌 Projetos / Criações
 
-* 🔹 [VitalMark](https://vitalmark.com.br/)
-  Plataforma completa para registro de marcas, com consulta, e acompanhamento de marca.
+* <img src="assets/professor-net.png" alt="" width="20" height="20" align="top" /> [**Professor Net**](https://professor-net.com.br/)
+  O Professor Net é feito para o professor autônomo: organize a agenda, controle quem pagou, envie materiais e dê aos seus alunos uma área própria, com a sua marca.
 
-* 🔹 [DevClub FullStack](https://rodolfomori.com.br/devclub/)
-  Projeto desenvolvido durante formação FullStack
+* <img src="assets/vitalmark.png" alt="" width="20" height="20" align="top" /> [**VitalMark**](https://vitalmark.com.br/)
+  Plataforma completa para registro de marcas, com consulta e acompanhamento de marca.
+
+* 🔹 [**DevClub FullStack**](https://rodolfomori.com.br/devclub/)
+  Projeto desenvolvido durante a formação FullStack
   👉 <a href="https://github.com/GugolhoS/code-club-hamburguer/tree/main" target="_blank">Ver projeto</a>
-
 ---
 
 ### 📫 Contato
